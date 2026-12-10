@@ -17,36 +17,40 @@ I build web applications across the stack — from thoughtful interfaces and rol
 
 ## 01 / The stack
 
-I choose tools around the job they need to do: build the experience, run the application, manage data, and ship reliably.
+Not a badge collection — this is how I think about the tools in a full-stack build.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>01 — EXPERIENCE</strong><br />
-      <sub>Interfaces users work with</sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS and Redux" />
+      <strong>01 / THE INTERFACE</strong><br />
+      <sub>Turn user journeys into responsive screens.</sub><br /><br />
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS and Redux" /><br />
+      <sub>HTML · CSS · JavaScript · TypeScript · React · Next.js · Tailwind · Redux</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>02 — APPLICATION</strong><br />
-      <sub>Server-side logic and APIs</sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
+      <strong>02 / THE APPLICATION</strong><br />
+      <sub>Turn actions into validated, permission-aware operations.</sub><br /><br />
+      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" /><br />
+      <sub>Node.js · Express</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>03 — DATA & INTEGRATIONS</strong><br />
-      <sub>Persistence, ORM and managed services</sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,firebase,cloudinary" alt="PostgreSQL, MongoDB, MySQL, Prisma, Firebase and Cloudinary" />
+      <strong>03 / THE DATA</strong><br />
+      <sub>Model information so the application can trust and retrieve it.</sub><br /><br />
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma" alt="PostgreSQL, MongoDB, MySQL and Prisma" /><br />
+      <sub>PostgreSQL · MongoDB · MySQL · Prisma</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>04 — DELIVERY</strong><br />
-      <sub>Version control, testing and deployment workflow</sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vercel" alt="Git, GitHub, Docker, Postman, Figma and Vercel" />
+      <strong>04 / THE INTEGRATIONS & DELIVERY</strong><br />
+      <sub>Connect external services and move changes safely to production.</sub><br /><br />
+      <img src="https://skillicons.dev/icons?i=firebase,cloudinary,git,github,docker,postman,figma,vercel" alt="Firebase, Cloudinary, Git, GitHub, Docker, Postman, Figma and Vercel" /><br />
+      <sub>Firebase · Cloudinary · Git · GitHub · Docker · Postman · Figma · Vercel</sub>
     </td>
   </tr>
 </table>
 
-<sub>My default direction: TypeScript across the stack, clear API boundaries, and data models designed around real application workflows.</sub>
+**My through-line:** TypeScript for safer application code, explicit API contracts between client and server, and data models shaped by the workflow—not by the UI alone.
 
 ## 02 / Inside a build
 
@@ -74,31 +78,40 @@ Prescripto separates the patient experience, administrative operations, and doct
 
 ## 03 / How I approach engineering
 
-I work in short feedback loops. Each stage should leave behind something concrete—not just another task marked complete.
+**Start with the behaviour. Then choose the smallest reliable design that supports it.**
 
 ```mermaid
 flowchart TD
-    A["01 · DISCOVER<br/>Users · requirements · constraints"]
-    B["02 · DESIGN THE CONTRACT<br/>Flows · data model · API · permissions"]
-    C["03 · BUILD A VERTICAL SLICE<br/>One complete path, end to end"]
-    D["04 · VERIFY THE BEHAVIOUR<br/>Validation · edge cases · failure states"]
-    E["05 · SHIP & LEARN<br/>Review · deploy · improve"]
+    U(["USER NEED / BUSINESS RULE"])
+    F["Map the flow<br/>Who can do what?"]
+    C["Define the contract<br/>API · data · permissions"]
+    B["Build one vertical slice<br/>UI → API → database"]
+    V{"Does it behave<br/>correctly?"}
+    S(["SHIP A VERIFIED CHANGE"])
+    R["Trace the failure<br/>Input · access · state · network"]
 
-    A --> B --> C --> D --> E
-    D -. "Gaps or regressions" .-> B
+    U --> F --> C --> B --> V
+    V -- "Yes" --> S
+    V -- "No" --> R --> C
 
-    classDef stage fill:#111827,stroke:#64748b,color:#f8fafc,stroke-width:1.5px
-    classDef finish fill:#1f3b2d,stroke:#84cc16,color:#f7fee7,stroke-width:2px
-    class A,B,C,D stage
-    class E finish
+    classDef start fill:#172554,stroke:#60a5fa,color:#eff6ff,stroke-width:2px
+    classDef work fill:#111827,stroke:#64748b,color:#f8fafc,stroke-width:1.5px
+    classDef decision fill:#422006,stroke:#f59e0b,color:#fffbeb,stroke-width:1.5px
+    classDef done fill:#14532d,stroke:#84cc16,color:#f0fdf4,stroke-width:2px
+    class U start
+    class F,C,B,R work
+    class V decision
+    class S done
 ```
 
-| Engineering rule | What it means in practice |
-|---|---|
-| **Make the boundary clear** | Keep UI, business rules, API handlers, and data access responsibilities separate. |
-| **Protect the data** | Validate input, enforce permissions on the server, and make important state changes explicit. |
-| **Prefer small, testable slices** | Build one useful end-to-end flow before expanding the feature surface. |
-| **Treat failure as a real state** | Account for invalid input, unavailable services, empty results, and network errors—not only the happy path. |
+I use four practical checks while building:
+
+| Check | Question I ask | Engineering response |
+|---|---|---|
+| **Ownership** | Who is allowed to perform this action? | Enforce authorization at the API—not only by hiding a button. |
+| **Integrity** | What must remain true after this operation? | Validate inputs and protect important state changes at the data boundary. |
+| **Resilience** | What happens when a request fails or data is missing? | Design loading, empty, validation, and error states as part of the feature. |
+| **Maintainability** | Can the next change be made without untangling everything? | Keep responsibilities clear and deliver in small, reviewable slices. |
 
 ## 04 / Current focus
 
