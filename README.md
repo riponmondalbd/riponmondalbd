@@ -1,75 +1,75 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/riponmondalbd/image/main/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966.gif" align="center" style="width: 50%" />
-</div>  
+
+# Ripon Mondal
+
+**Full Stack Developer** · Bangladesh
+
+I build web applications across the stack — from responsive user interfaces to backend APIs and database-driven features.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://riponmondalbd.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/riponmondalbd)
+[![Email](https://img.shields.io/badge/Email-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:contact.riponmondal@gmail.com)
+
+</div>
+
+---
+
+## Tech Stack
+
+**Frontend** · React · Next.js · TypeScript · JavaScript · Tailwind CSS · Redux
+
+**Backend** · Node.js · Express · REST APIs · JWT · OAuth
+
+**Database & Services** · PostgreSQL · MongoDB · MySQL · Prisma · Mongoose · Firebase · Cloudinary
+
+**Tools** · Git · GitHub · Docker · Postman · Figma · Vercel
 
 <p align="center">
-<a href="https://www.linkedin.com/in/riponmondalbd"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"></a>
-<a href="https://www.facebook.com/riponmondalbd"><img src="https://img.shields.io/badge/Facebook-3b5998?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Badge"></a>
-<a href="https://www.instagram.com/riponmondalbd"><img src="https://img.shields.io/badge/Instagram-5851DB?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"></a>
-<a href="https://x.com/ripon_mondal_bd"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="X Badge"></a>
-<!-- <a href="https://www.behance.net/riponmondalbd"><img src="https://img.shields.io/badge/Behance-053eff?style=for-the-badge&logo=behance&logoColor=white" alt="Behance Badge"></a> -->
-<a href="https://wakatime.com/@riponmondalbd"><img src="https://img.shields.io/badge/WakaTime-0071b2?style=for-the-badge&logo=wakatime&logoColor=white" alt="WakaTime Badge"></a>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux,nodejs,express,postgres,mongodb,mysql,prisma,firebase,git,github,docker,postman,figma,vercel&perline=11" alt="Technologies and tools" />
 </p>
 
+## Selected Work
 
-<h1 align="center"> Hi, <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" 
-         alt="Waving hand animated gif"
-         height="45"
-         width="45" /> I'm Ripon Mondal</h1>
-	 
-<h3 align="center">A passionate Web developer from Bangladesh</h3>
+### [Prescripto — Hospital Appointment Platform](https://github.com/riponmondalbd/Prescripto)
 
-<div align="center">
-	<a href="https://wakatime.com/@c147a387-bdfb-4149-bf5f-56eb0432af87">
-    	<img src="https://wakatime.com/badge/user/c147a387-bdfb-4149-bf5f-56eb0432af87.svg" />
-	</a>
-</div>
-	 
-<P align="center">
-	<img align="right" alt="Coding" width="36%" src="https://github.com/riponmondalbd/image/blob/main/developer.gif?raw=true">
+A full-stack appointment platform with separate experiences for patients, doctors, and administrators.
+
+- Patient workflows for doctor discovery, appointment booking, and profile management.
+- Doctor and admin dashboards for appointment and doctor management.
+- REST API backend with authentication, MongoDB, and Cloudinary integration.
+
+**Built with:** React · Vite · Node.js · Express · MongoDB · Mongoose · Cloudinary
+
+[Live Demo](https://prescripto-doct.vercel.app/) · [Source Code](https://github.com/riponmondalbd/Prescripto)
+
+<p align="center">
+  <a href="https://github.com/riponmondalbd?tab=repositories">Explore all repositories →</a>
 </p>
 
-- 🔭 I’m currently working on **Self Development**
+## Coding Activity
 
-- 🌱 I’m currently learning **Backend Technology**
+<p align="center">
+  <a href="https://wakatime.com/@c147a387-bdfb-4149-bf5f-56eb0432af87">
+    <img src="https://wakatime.com/badge/user/c147a387-bdfb-4149-bf5f-56eb0432af87.svg" alt="Total coding time tracked by WakaTime" />
+  </a>
+</p>
 
-- 👨‍💻 All of my projects are available at <a href="https://github.com/riponmondalbd?tab=repositories" target="blank">Click Hare</a>
+<p align="center"><strong>Languages · Last 30 Days</strong></p>
+<p align="center">
+  <a href="https://wakatime.com/share/@riponmondalbd/90b55ef3-5906-4b77-af51-6bd9d34be32c.svg">
+    <img src="https://wakatime.com/share/@riponmondalbd/90b55ef3-5906-4b77-af51-6bd9d34be32c.svg" width="100%" alt="WakaTime language breakdown over the last 30 days" />
+  </a>
+</p>
 
-- 💬 Ask me about **Anything**
+<p align="center"><strong>Daily Activity · Last 30 Days</strong></p>
+<p align="center">
+  <a href="https://wakatime.com/share/@riponmondalbd/23d5afeb-8973-4b14-9694-785756fd6172.svg">
+    <img src="https://wakatime.com/share/@riponmondalbd/23d5afeb-8973-4b14-9694-785756fd6172.svg" width="100%" alt="WakaTime daily coding activity over the last 30 days" />
+  </a>
+</p>
 
-- 📫 Reach me **contact.riponmondal@gmail.com**
+## A Random Developer Quote
 
-- ⚡ Fun fact **Code is awesome**
-
-<br>
-
-## 📈 Stats:
-<div align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=riponmondalbd" />
-</div>
-
-## ⌨️ Activity
-<div align="center">
-	<h3>Languages over Last 30 Days</h3>
-	<a href="https://wakatime.com/share/@riponmondalbd/90b55ef3-5906-4b77-af51-6bd9d34be32c.svg">
-		<img src="https://wakatime.com/share/@riponmondalbd/90b55ef3-5906-4b77-af51-6bd9d34be32c.svg" width="100%" />
-	</a>
-</div>
-
-##
-<div align="center">
-	<h3>Coding Activity over Last 30 Days</h3>
-	<a href="https://wakatime.com/share/@riponmondalbd/23d5afeb-8973-4b14-9694-785756fd6172.svg">
-		<img src="https://wakatime.com/share/@riponmondalbd/23d5afeb-8973-4b14-9694-785756fd6172.svg" width="100%" />
-	</a>
-</div>
-
-## ✍️Random Dev Quote
-<div align="center">
-  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=default&animation=grow_out_in" width="100%" />
-</div>
-
-##
-<div align="center">
-<img src="https://raw.githubusercontent.com/riponmondalbd/image/main/scroll-down.gif" align = "center" style = "width: 35%" />
-</div>  
+<p align="center">
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=default&animation=grow_out_in" width="90%" alt="Random developer quote" />
+</p>
