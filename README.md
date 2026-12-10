@@ -17,32 +17,29 @@ I build web applications across the stack — from thoughtful interfaces and rol
 
 ## 01 / The stack
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>FRONTEND</strong>
+### FRONTEND
 
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS and Redux" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>BACKEND</strong>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS and Redux" />
+</p>
 
-      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>DATA &amp; SERVICES</strong>
+### BACKEND
 
-      <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,firebase,cloudinary" alt="PostgreSQL, MongoDB, MySQL, Prisma, Firebase and Cloudinary" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>TOOLS &amp; WORKFLOW</strong>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
+</p>
 
-      <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vercel" alt="Git, GitHub, Docker, Postman, Figma and Vercel" />
-    </td>
-  </tr>
-</table>
+### DATA & SERVICES
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,firebase,cloudinary" alt="PostgreSQL, MongoDB, MySQL, Prisma, Firebase and Cloudinary" />
+</p>
+
+### TOOLS & WORKFLOW
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vercel" alt="Git, GitHub, Docker, Postman, Figma and Vercel" />
+</p>
 
 ## 02 / Inside a build
 
@@ -70,40 +67,12 @@ Prescripto separates the patient experience, administrative operations, and doct
 
 ## 03 / How I approach engineering
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-      **01 — Understand**
-
-      Clarify the user flow, business rules, edge cases, and acceptance criteria before implementation.
-
-    </td>
-    <td width="50%" valign="top">
-
-      **02 — Structure**
-
-      Define application boundaries, data relationships, API contracts, and access rules.
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-      **03 — Build**
-
-      Implement in small, reviewable steps. Keep UI, business logic, and data access responsibilities clear.
-
-    </td>
-    <td width="50%" valign="top">
-
-      **04 — Verify & ship**
-
-      Validate API behavior, handle failure states, review changes, and prepare a reliable deployment.
-
-    </td>
-  </tr>
-</table>
+| STEP | APPROACH | WHAT I DO |
+|:---:|---|---|
+| 01 | **Understand** | Clarify user flows, business rules, edge cases, and requirements before coding. |
+| 02 | **Structure** | Plan application architecture, database relationships, API contracts, and access rules. |
+| 03 | **Build** | Develop in small, reviewable steps with clear separation of responsibilities. |
+| 04 | **Verify & Ship** | Test API behavior, handle failure states, review changes, and prepare deployment. |
 
 ## 04 / Current focus
 
