@@ -4,38 +4,62 @@
 
 <br/>
 
-<a href="https://riponmondalbd.vercel.app/">Portfolio</a>
-&nbsp;·&nbsp;
-<a href="https://github.com/riponmondalbd?tab=repositories">Repositories</a>
-&nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/riponmondalbd">LinkedIn</a>
-&nbsp;·&nbsp;
-<a href="mailto:contact.riponmondal@gmail.com">Email</a>
-&nbsp;·&nbsp;
-<a href="https://wakatime.com/@riponmondalbd">WakaTime</a>
+<a href="https://riponmondalbd.vercel.app/">PORTFOLIO</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/riponmondalbd?tab=repositories">GITHUB</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/riponmondalbd">LINKEDIN</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:contact.riponmondal@gmail.com">CONTACT</a>
 
 </div>
 
-## About
+<br/>
 
-I'm a **Full Stack Developer** based in Bangladesh, focused on building useful web applications from interface to backend. I enjoy turning requirements into maintainable features, working with APIs and databases, and continuously improving how I build software.
+<table>
+<tr>
+<td width="58%" valign="top">
 
-- **Frontend** — React, Next.js, TypeScript, Tailwind CSS
-- **Backend** — Node.js, Express, REST APIs, authentication
-- **Databases** — PostgreSQL, MongoDB, MySQL
-- **Currently exploring** — scalable architecture, secure authentication, and reliable application design
+### About
 
-## Tech Stack
+I'm a **Full Stack Developer** from Bangladesh who enjoys building thoughtful web experiences and dependable backend systems.
+
+I work across the stack — from responsive interfaces and API design to database modelling, authentication, and deployment. My focus is writing clear code, solving practical problems, and getting better with every build.
+
+</td>
+<td width="42%" valign="top">
+
+### At a glance
+
+- **Focus** — Full Stack Web Development
+- **Frontend** — React, Next.js, TypeScript
+- **Backend** — Node.js, Express, REST APIs
+- **Data** — PostgreSQL, MongoDB, MySQL
+- **Timezone** — UTC +06:00
+
+</td>
+</tr>
+</table>
+
+---
+
+## Technology
 
 <div align="center">
+
+**Frontend**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS and Redux" />
 
 <br/><br/>
 
+**Backend & Data**
+
 <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql,prisma,firebase" alt="Node.js, Express, PostgreSQL, MongoDB, MySQL, Prisma and Firebase" />
 
 <br/><br/>
+
+**Tools & Workflow**
 
 <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vercel" alt="Git, GitHub, Docker, Postman, Figma and Vercel" />
 
@@ -43,7 +67,7 @@ I'm a **Full Stack Developer** based in Bangladesh, focused on building useful w
 
 ---
 
-## Coding Activity · Last 30 Days
+## Coding Rhythm · Last 30 Days
 
 <div align="center">
 
@@ -53,34 +77,47 @@ I'm a **Full Stack Developer** based in Bangladesh, focused on building useful w
 
 <br/><br/>
 
-**Language Breakdown**
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Languages**
 
 <img src="https://wakatime.com/share/@riponmondalbd/90b55ef3-5906-4b77-af51-6bd9d34be32c.svg" width="100%" alt="WakaTime language breakdown over the last 30 days" />
 
-<br/>
+</td>
+<td width="50%" valign="top">
 
-**Daily Coding Activity**
+**Daily Activity**
 
 <img src="https://wakatime.com/share/@riponmondalbd/23d5afeb-8973-4b14-9694-785756fd6172.svg" width="100%" alt="WakaTime daily coding activity over the last 30 days" />
 
-</div>
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="./assets/github-metrics.svg" width="100%" alt="GitHub profile statistics and contribution activity" />
+</td>
+</tr>
+</table>
 
 </div>
 
-## Developer Quote
+---
+
+## GitHub Overview
 
 <div align="center">
+
+<img src="./assets/github-metrics.svg" width="100%" alt="GitHub profile activity and contribution overview" />
+
+</div>
+
+---
+
+<div align="center">
+
+### A thought worth keeping
 
 <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=default&animation=grow_out_in" width="100%" alt="Random developer quote" />
 
-<br/><br/>
+<br/>
 
-<sub>Thanks for stopping by. Keep learning, keep building.</sub>
+<sub>Build with curiosity. Improve with intention.</sub>
 
 </div>
