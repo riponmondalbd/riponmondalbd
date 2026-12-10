@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/riponmondalbd/riponmondalbd/design/premium-profile-readme/assets/profile-banner.svg" width="100%" alt="Ripon Mondal — Full Stack Developer" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Ripon Mondal — Full Stack Developer" />
 
 <br/>
 
@@ -69,7 +69,7 @@ I'm a **Full Stack Developer** based in Bangladesh, focused on building useful w
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/riponmondalbd/riponmondalbd/design/premium-profile-readme/assets/github-metrics.svg" width="100%" alt="GitHub profile statistics and contribution activity" />
+<img src="./assets/github-metrics.svg" width="100%" alt="GitHub profile statistics and contribution activity" />
 
 </div>
 
