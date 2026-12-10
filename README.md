@@ -17,65 +17,119 @@ I build web applications across the stack — from thoughtful interfaces and rol
 
 ## 01 / The stack
 
-I think about a stack as a path a request travels—not a trophy shelf of logos.
+A full-stack application is a set of connected responsibilities. This is the path I design for: each layer has a clear job and a clear boundary.
+
+```mermaid
+flowchart LR
+    U(["USER"])
+    UI["PRESENTATION<br/>Web · responsive UI"]
+    API["APPLICATION<br/>Routes · business rules · auth"]
+    DATA[("DATA<br/>Models · persistence")]
+    EXT["INTEGRATIONS<br/>Files · email · external APIs"]
+    SHIP["DELIVERY<br/>Tests · CI · deployment"]
+
+    U --> UI --> API --> DATA
+    API <--> EXT
+    API --> SHIP
+
+    classDef user fill:#172554,stroke:#60a5fa,color:#eff6ff,stroke-width:2px
+    classDef layer fill:#111827,stroke:#64748b,color:#f8fafc,stroke-width:1.5px
+    classDef data fill:#422006,stroke:#f59e0b,color:#fffbeb,stroke-width:1.5px
+    classDef ship fill:#14532d,stroke:#84cc16,color:#f0fdf4,stroke-width:2px
+    class U user
+    class UI,API,EXT layer
+    class DATA data
+    class SHIP ship
+```
+
+**Technology toolkit**
+
+| Responsibility | Technologies |
+|---|---|
+| **Frontend** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Redux |
+| **Backend** | Node.js, Express |
+| **Data & services** | PostgreSQL, MongoDB, MySQL, Prisma, Firebase, Cloudinary |
+| **Tools & delivery** | Git, GitHub, Docker, Postman, Figma, Vercel |
 
 <p align="center">
-  <img src="./assets/stack-toolchain.svg" width="100%" alt="My toolchain from interface through application logic and data services to delivery." />
-</p>
-
-**Technology logos**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux,nodejs,express,postgres,mongodb,mysql,prisma,firebase,cloudinary,git,github,docker,postman,figma,vercel" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Redux, Node.js, Express, PostgreSQL, MongoDB, MySQL, Prisma, Firebase, Cloudinary, Git, GitHub, Docker, Postman, Figma and Vercel" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux,nodejs,express,postgres,mongodb,mysql,prisma,firebase,cloudinary,git,github,docker,postman,figma,vercel" alt="Technology logos: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Redux, Node.js, Express, PostgreSQL, MongoDB, MySQL, Prisma, Firebase, Cloudinary, Git, GitHub, Docker, Postman, Figma and Vercel" />
 </p>
 
 ## 02 / Inside a build
 
-### Prescripto — a multi-role appointment platform
+A project is more than a collection of screens. It is a connected system that turns a real need into a dependable outcome.
 
-Rather than presenting a list of project names, here's a closer look at how one full-stack application is structured.
+```mermaid
+flowchart TD
+    P["01 · PROBLEM<br/>Who needs what, and why?"]
+    R["02 · REQUIREMENTS<br/>Flows · rules · edge cases"]
+    D["03 · DESIGN<br/>UX · architecture · data model"]
+    I["04 · IMPLEMENT<br/>UI · API · integrations"]
+    Q["05 · QUALITY<br/>Tests · security · accessibility"]
+    L["06 · RELEASE & LEARN<br/>Deploy · observe · improve"]
 
-Prescripto separates the patient experience, administrative operations, and doctor workspace while connecting them to a shared API and data layer.
+    P --> R --> D --> I --> Q --> L
+    Q -. "Gaps found" .-> D
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/riponmondalbd/riponmondalbd/design/premium-profile-readme/assets/prescripto-system-map.svg" width="100%" alt="Prescripto architecture: patient app, admin dashboard and doctor dashboard connect to an Express API, MongoDB and Cloudinary." />
-</p>
+    classDef start fill:#172554,stroke:#60a5fa,color:#eff6ff,stroke-width:2px
+    classDef stage fill:#111827,stroke:#64748b,color:#f8fafc,stroke-width:1.5px
+    classDef finish fill:#14532d,stroke:#84cc16,color:#f0fdf4,stroke-width:2px
+    class P start
+    class R,D,I,Q stage
+    class L finish
+```
 
-| Layer | Implementation |
-|:--|:--|
-| Patient application | Doctor discovery, speciality filtering, appointment booking, profile and booking management |
-| Admin workspace | Doctor management, appointment oversight and dashboard data |
-| Doctor workspace | Appointment review, availability and profile management |
-| API & data | Express 5, MongoDB, Mongoose and role-specific route groups |
-| Supporting services | JWT authentication, Cloudinary media storage and Multer uploads |
+| Build layer | Questions to resolve |
+|---|---|
+| **Problem & users** | What problem matters? Who uses the system? What does success look like? |
+| **Experience & rules** | What can each user do? Which states, validations, and edge cases exist? |
+| **Architecture & data** | What are the boundaries? Where does each piece of data live? |
+| **Implementation** | How do the interface, API, database, and external services work together? |
+| **Quality & release** | How are correctness, security, accessibility, deployment, and future changes handled? |
 
-**What this demonstrates:** multiple role-specific interfaces, a shared backend, separated API responsibilities, and an integrated media workflow.
-
-[Explore the Prescripto repository →](https://github.com/riponmondalbd/Prescripto)
+**The principle:** understand the workflow first, design the smallest coherent system around it, then validate the whole journey—not just isolated screens.
 
 ## 03 / How I approach engineering
 
-I don't treat implementation as finished when the screen looks right. I follow the change all the way from its expected behaviour to its failure paths.
+My approach is deliberately practical: make the problem clear, keep responsibilities explicit, and prove that the result behaves as expected.
 
-<p align="center">
-  <img src="./assets/engineering-loop.svg" width="100%" alt="Four-stage engineering loop: define behaviour, design boundaries and contracts, implement a vertical slice, then verify it. Failed checks return to design." />
-</p>
+```mermaid
+flowchart TD
+    A["UNDERSTAND<br/>Expected behaviour"]
+    B["MAKE BOUNDARIES EXPLICIT<br/>UI · API · data · permissions"]
+    C["BUILD IN SMALL SLICES<br/>One complete path at a time"]
+    D{"VERIFY"}
+    E["RELEASE<br/>Review · document · deploy"]
+    F["INVESTIGATE<br/>Trace the cause, not the symptom"]
 
-**My release gate**
+    A --> B --> C --> D
+    D -- "Pass" --> E
+    D -- "Fail" --> F --> B
 
-Before I consider a change ready, I check:
+    classDef work fill:#111827,stroke:#64748b,color:#f8fafc,stroke-width:1.5px
+    classDef decision fill:#422006,stroke:#f59e0b,color:#fffbeb,stroke-width:1.5px
+    classDef done fill:#14532d,stroke:#84cc16,color:#f0fdf4,stroke-width:2px
+    class A,B,C,F work
+    class D decision
+    class E done
+```
 
-- [ ] The expected behaviour and acceptance criteria are clear.
-- [ ] Authentication and permissions are enforced by the server.
-- [ ] Inputs and important data transitions are validated.
-- [ ] Loading, empty, success, and error states are handled.
-- [ ] Critical paths have been tested and the change is reviewable.
+**Principles I use to make decisions**
 
-## 04 / Current focus
+- **Clarity over cleverness** — prefer the simplest design that satisfies the real requirements.
+- **Security at the boundary** — validate input and enforce authorization where the action is performed.
+- **Data integrity first** — define what must remain true before changing application state.
+- **Failure is part of the design** — account for invalid input, unavailable services, and unexpected states.
+- **Small changes, fast feedback** — keep work reviewable and verify behaviour continuously.
 
-- Building maintainable full-stack applications with **TypeScript, React / Next.js, Node.js, and PostgreSQL**.
-- Strengthening **authentication, authorization, API validation, and database design**.
-- Improving delivery habits through **small changes, Git-based reviews, testing, and CI-friendly workflows**.
+## 04 / Engineering priorities
+
+The areas I keep strengthening across projects and learning work:
+
+- **System thinking** — translate ambiguous requirements into clear user flows, boundaries, and maintainable architecture.
+- **Reliable data and APIs** — improve validation, authorization, data modelling, and predictable error handling.
+- **Product-quality interfaces** — build accessible, responsive experiences with deliberate loading, empty, and error states.
+- **Engineering discipline** — write testable code, review changes carefully, and keep delivery workflows repeatable.
 
 ## 05 / Coding activity
 
