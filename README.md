@@ -17,40 +17,17 @@ I build web applications across the stack — from thoughtful interfaces and rol
 
 ## 01 / The stack
 
-Not a badge collection — this is how I think about the tools in a full-stack build.
+I think about a stack as a path a request travels—not a trophy shelf of logos.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>01 / THE INTERFACE</strong><br />
-      <sub>Turn user journeys into responsive screens.</sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS and Redux" /><br />
-      <sub>HTML · CSS · JavaScript · TypeScript · React · Next.js · Tailwind · Redux</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>02 / THE APPLICATION</strong><br />
-      <sub>Turn actions into validated, permission-aware operations.</sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" /><br />
-      <sub>Node.js · Express</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>03 / THE DATA</strong><br />
-      <sub>Model information so the application can trust and retrieve it.</sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma" alt="PostgreSQL, MongoDB, MySQL and Prisma" /><br />
-      <sub>PostgreSQL · MongoDB · MySQL · Prisma</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>04 / THE INTEGRATIONS & DELIVERY</strong><br />
-      <sub>Connect external services and move changes safely to production.</sub><br /><br />
-      <img src="https://skillicons.dev/icons?i=firebase,cloudinary,git,github,docker,postman,figma,vercel" alt="Firebase, Cloudinary, Git, GitHub, Docker, Postman, Figma and Vercel" /><br />
-      <sub>Firebase · Cloudinary · Git · GitHub · Docker · Postman · Figma · Vercel</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/stack-toolchain.svg" width="100%" alt="My toolchain from interface through application logic and data services to delivery." />
+</p>
 
-**My through-line:** TypeScript for safer application code, explicit API contracts between client and server, and data models shaped by the workflow—not by the UI alone.
+**Technology logos**
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux,nodejs,express,postgres,mongodb,mysql,prisma,firebase,cloudinary,git,github,docker,postman,figma,vercel" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Redux, Node.js, Express, PostgreSQL, MongoDB, MySQL, Prisma, Firebase, Cloudinary, Git, GitHub, Docker, Postman, Figma and Vercel" />
+</p>
 
 ## 02 / Inside a build
 
@@ -78,40 +55,21 @@ Prescripto separates the patient experience, administrative operations, and doct
 
 ## 03 / How I approach engineering
 
-**Start with the behaviour. Then choose the smallest reliable design that supports it.**
+I don't treat implementation as finished when the screen looks right. I follow the change all the way from its expected behaviour to its failure paths.
 
-```mermaid
-flowchart TD
-    U(["USER NEED / BUSINESS RULE"])
-    F["Map the flow<br/>Who can do what?"]
-    C["Define the contract<br/>API · data · permissions"]
-    B["Build one vertical slice<br/>UI → API → database"]
-    V{"Does it behave<br/>correctly?"}
-    S(["SHIP A VERIFIED CHANGE"])
-    R["Trace the failure<br/>Input · access · state · network"]
+<p align="center">
+  <img src="./assets/engineering-loop.svg" width="100%" alt="Four-stage engineering loop: define behaviour, design boundaries and contracts, implement a vertical slice, then verify it. Failed checks return to design." />
+</p>
 
-    U --> F --> C --> B --> V
-    V -- "Yes" --> S
-    V -- "No" --> R --> C
+**My release gate**
 
-    classDef start fill:#172554,stroke:#60a5fa,color:#eff6ff,stroke-width:2px
-    classDef work fill:#111827,stroke:#64748b,color:#f8fafc,stroke-width:1.5px
-    classDef decision fill:#422006,stroke:#f59e0b,color:#fffbeb,stroke-width:1.5px
-    classDef done fill:#14532d,stroke:#84cc16,color:#f0fdf4,stroke-width:2px
-    class U start
-    class F,C,B,R work
-    class V decision
-    class S done
-```
+Before I consider a change ready, I check:
 
-I use four practical checks while building:
-
-| Check | Question I ask | Engineering response |
-|---|---|---|
-| **Ownership** | Who is allowed to perform this action? | Enforce authorization at the API—not only by hiding a button. |
-| **Integrity** | What must remain true after this operation? | Validate inputs and protect important state changes at the data boundary. |
-| **Resilience** | What happens when a request fails or data is missing? | Design loading, empty, validation, and error states as part of the feature. |
-| **Maintainability** | Can the next change be made without untangling everything? | Keep responsibilities clear and deliver in small, reviewable slices. |
+- [ ] The expected behaviour and acceptance criteria are clear.
+- [ ] Authentication and permissions are enforced by the server.
+- [ ] Inputs and important data transitions are validated.
+- [ ] Loading, empty, success, and error states are handled.
+- [ ] Critical paths have been tested and the change is reviewable.
 
 ## 04 / Current focus
 
