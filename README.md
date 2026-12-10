@@ -85,7 +85,7 @@ flowchart TD
     E["05 · SHIP & LEARN<br/>Review · deploy · improve"]
 
     A --> B --> C --> D --> E
-    D -. " 발견: gaps or regressions " .-> B
+    D -. "Gaps or regressions" .-> B
 
     classDef stage fill:#111827,stroke:#64748b,color:#f8fafc,stroke-width:1.5px
     classDef finish fill:#1f3b2d,stroke:#84cc16,color:#f7fee7,stroke-width:2px
