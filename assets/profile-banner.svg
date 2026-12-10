@@ -1,29 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Ripon Mondal — Developer</title>
-  <desc id="desc">A minimal dark navy banner with a subtle blue accent and developer introduction.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Ripon Mondal — Full Stack Developer</title>
+  <desc id="desc">Minimal midnight-blue developer banner with a subtle grid, blue-violet glow and code mark.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="1" stop-color="#111c31"/>
+      <stop offset="0" stop-color="#080f1d"/>
+      <stop offset=".55" stop-color="#101b30"/>
+      <stop offset="1" stop-color="#111827"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#38bdf8"/>
       <stop offset="1" stop-color="#818cf8"/>
     </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#94a3b8" stroke-opacity=".08" stroke-width="1"/>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity=".07"/>
     </pattern>
   </defs>
-  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
-  <circle cx="1060" cy="40" r="210" fill="#2563eb" opacity=".10"/>
-  <circle cx="1110" cy="300" r="180" fill="#38bdf8" opacity=".08"/>
-  <rect x="72" y="68" width="5" height="184" rx="3" fill="url(#accent)"/>
-  <text x="112" y="112" fill="#93c5fd" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="4">HELLO, I'M</text>
-  <text x="108" y="178" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5">Ripon Mondal</text>
-  <text x="112" y="222" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="23">Frontend Developer  ·  MERN Stack Developer</text>
-  <text x="112" y="266" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.5">BUILDING THOUGHTFUL DIGITAL EXPERIENCES</text>
-  <g transform="translate(1005 126)" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
-    <path d="M-34 -24L-62 0l28 24M34 -24L62 0 34 24M14 -38L-14 38"/>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <circle cx="1030" cy="165" r="260" fill="url(#glow)"/>
+  <path d="M76 76V264" stroke="url(#line)" stroke-width="5" stroke-linecap="round"/>
+  <text x="116" y="112" fill="#7dd3fc" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="5">HELLO, I'M</text>
+  <text x="112" y="184" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.8">Ripon Mondal</text>
+  <text x="116" y="232" fill="#dbeafe" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="600">Full Stack Developer</text>
+  <text x="116" y="276" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.8">DESIGNING · BUILDING · IMPROVING</text>
+  <g transform="translate(1000 170)" fill="none" stroke="url(#line)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-42 -34L-82 0l40 34M42 -34L82 0 42 34M18 -54L-18 54"/>
+    <circle cx="0" cy="0" r="112" stroke="#93c5fd" stroke-opacity=".10" stroke-width="1"/>
+    <circle cx="0" cy="0" r="142" stroke="#93c5fd" stroke-opacity=".07" stroke-width="1"/>
   </g>
 </svg>
