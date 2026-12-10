@@ -20,24 +20,24 @@ I build web applications across the stack — from thoughtful interfaces and rol
 <table>
   <tr>
     <td width="50%" valign="top">
-      **FRONTEND**
+      <strong>FRONTEND</strong>
 
       <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS and Redux" />
     </td>
     <td width="50%" valign="top">
-      **BACKEND**
+      <strong>BACKEND</strong>
 
       <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      **DATA & SERVICES**
+      <strong>DATA &amp; SERVICES</strong>
 
       <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,firebase,cloudinary" alt="PostgreSQL, MongoDB, MySQL, Prisma, Firebase and Cloudinary" />
     </td>
     <td width="50%" valign="top">
-      **TOOLS & WORKFLOW**
+      <strong>TOOLS &amp; WORKFLOW</strong>
 
       <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vercel" alt="Git, GitHub, Docker, Postman, Figma and Vercel" />
     </td>
