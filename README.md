@@ -17,29 +17,36 @@ I build web applications across the stack — from thoughtful interfaces and rol
 
 ## 01 / The stack
 
-### FRONTEND
+I choose tools around the job they need to do: build the experience, run the application, manage data, and ship reliably.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS and Redux" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 — EXPERIENCE</strong><br />
+      <sub>Interfaces users work with</sub><br /><br />
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS and Redux" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 — APPLICATION</strong><br />
+      <sub>Server-side logic and APIs</sub><br /><br />
+      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 — DATA & INTEGRATIONS</strong><br />
+      <sub>Persistence, ORM and managed services</sub><br /><br />
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,firebase,cloudinary" alt="PostgreSQL, MongoDB, MySQL, Prisma, Firebase and Cloudinary" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 — DELIVERY</strong><br />
+      <sub>Version control, testing and deployment workflow</sub><br /><br />
+      <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vercel" alt="Git, GitHub, Docker, Postman, Figma and Vercel" />
+    </td>
+  </tr>
+</table>
 
-### BACKEND
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
-</p>
-
-### DATA & SERVICES
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,prisma,firebase,cloudinary" alt="PostgreSQL, MongoDB, MySQL, Prisma, Firebase and Cloudinary" />
-</p>
-
-### TOOLS & WORKFLOW
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,figma,vercel" alt="Git, GitHub, Docker, Postman, Figma and Vercel" />
-</p>
+<sub>My default direction: TypeScript across the stack, clear API boundaries, and data models designed around real application workflows.</sub>
 
 ## 02 / Inside a build
 
@@ -67,12 +74,31 @@ Prescripto separates the patient experience, administrative operations, and doct
 
 ## 03 / How I approach engineering
 
-| STEP | APPROACH | WHAT I DO |
-|:---:|---|---|
-| 01 | **Understand** | Clarify user flows, business rules, edge cases, and requirements before coding. |
-| 02 | **Structure** | Plan application architecture, database relationships, API contracts, and access rules. |
-| 03 | **Build** | Develop in small, reviewable steps with clear separation of responsibilities. |
-| 04 | **Verify & Ship** | Test API behavior, handle failure states, review changes, and prepare deployment. |
+I work in short feedback loops. Each stage should leave behind something concrete—not just another task marked complete.
+
+```mermaid
+flowchart TD
+    A["01 · DISCOVER<br/>Users · requirements · constraints"]
+    B["02 · DESIGN THE CONTRACT<br/>Flows · data model · API · permissions"]
+    C["03 · BUILD A VERTICAL SLICE<br/>One complete path, end to end"]
+    D["04 · VERIFY THE BEHAVIOUR<br/>Validation · edge cases · failure states"]
+    E["05 · SHIP & LEARN<br/>Review · deploy · improve"]
+
+    A --> B --> C --> D --> E
+    D -. " 발견: gaps or regressions " .-> B
+
+    classDef stage fill:#111827,stroke:#64748b,color:#f8fafc,stroke-width:1.5px
+    classDef finish fill:#1f3b2d,stroke:#84cc16,color:#f7fee7,stroke-width:2px
+    class A,B,C,D stage
+    class E finish
+```
+
+| Engineering rule | What it means in practice |
+|---|---|
+| **Make the boundary clear** | Keep UI, business rules, API handlers, and data access responsibilities separate. |
+| **Protect the data** | Validate input, enforce permissions on the server, and make important state changes explicit. |
+| **Prefer small, testable slices** | Build one useful end-to-end flow before expanding the feature surface. |
+| **Treat failure as a real state** | Account for invalid input, unavailable services, empty results, and network errors—not only the happy path. |
 
 ## 04 / Current focus
 
