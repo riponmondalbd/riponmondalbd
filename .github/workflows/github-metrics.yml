@@ -27,8 +27,10 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: riponmondalbd
           filename: assets/github-metrics.svg
-          base: header, activity, community, repositories, metadata
+          base: header, activity, repositories, metadata
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
           config_timezone: Asia/Dhaka
+          config_display: large
+          config_padding: 12
           output_action: commit
